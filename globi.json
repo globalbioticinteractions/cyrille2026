@@ -8,7 +8,7 @@
       "@language" : "en"
     } ],
     "rdfs:comment" : [ "inspired by https://www.w3.org/TR/2015/REC-tabular-data-model-20151217/" ],
-    "url" : "file:///home/jorrit/proj/globi/data-new/cyrille2026/10531_2026_3395_MOESM2_ESM_Plant-Insect-Interactions.tsv",
+    "url" : "10531_2026_3395_MOESM2_ESM_Plant-Insect-Interactions.tsv",
     "dcterms:bibliographicCitation" : "Cyrille, N., Lelièvre, Y., Dumbardon-Martial, E. et al. Wild insect flower visitor assemblages and resource use in tropical gardens: driven by floral offer, modulated by honeybees. Biodivers Conserv 35, 213 (2026). https://doi.org/10.1007/s10531-026-03395-9",
     "delimiter" : "\t",
     "headerRowCount" : 1,
