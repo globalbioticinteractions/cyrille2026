@@ -1,0 +1,20 @@
+<https://preston.guoda.bio> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/prov#SoftwareAgent> <urn:uuid:b5e30fb1-dc19-4cfc-88d2-04e6ae0bc972> .
+<https://preston.guoda.bio> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/prov#Agent> <urn:uuid:b5e30fb1-dc19-4cfc-88d2-04e6ae0bc972> .
+<https://preston.guoda.bio> <http://purl.org/dc/terms/description> "Preston is a software program that finds, archives and provides access to biodiversity datasets."@en <urn:uuid:b5e30fb1-dc19-4cfc-88d2-04e6ae0bc972> .
+<urn:uuid:b5e30fb1-dc19-4cfc-88d2-04e6ae0bc972> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/prov#Activity> <urn:uuid:b5e30fb1-dc19-4cfc-88d2-04e6ae0bc972> .
+<urn:uuid:b5e30fb1-dc19-4cfc-88d2-04e6ae0bc972> <http://purl.org/dc/terms/description> "A crawl event that discovers biodiversity archives."@en <urn:uuid:b5e30fb1-dc19-4cfc-88d2-04e6ae0bc972> .
+<urn:uuid:b5e30fb1-dc19-4cfc-88d2-04e6ae0bc972> <http://www.w3.org/ns/prov#startedAtTime> "2026-07-31T12:39:25.065Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> <urn:uuid:b5e30fb1-dc19-4cfc-88d2-04e6ae0bc972> .
+<urn:uuid:b5e30fb1-dc19-4cfc-88d2-04e6ae0bc972> <http://www.w3.org/ns/prov#wasStartedBy> <https://preston.guoda.bio> <urn:uuid:b5e30fb1-dc19-4cfc-88d2-04e6ae0bc972> .
+<https://doi.org/10.5281/zenodo.1410543> <http://www.w3.org/ns/prov#usedBy> <urn:uuid:b5e30fb1-dc19-4cfc-88d2-04e6ae0bc972> <urn:uuid:b5e30fb1-dc19-4cfc-88d2-04e6ae0bc972> .
+<https://doi.org/10.5281/zenodo.1410543> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://purl.org/dc/dcmitype/Software> <urn:uuid:b5e30fb1-dc19-4cfc-88d2-04e6ae0bc972> .
+<https://doi.org/10.5281/zenodo.1410543> <http://purl.org/dc/terms/bibliographicCitation> "Jorrit Poelen, Icaro Alzuru, & Michael Elliott. 2018-2026. Preston: a biodiversity dataset tracker (Version 0.11.7@89924ba4e84f906f56e5908b16bfc03226654565) [Software]. Zenodo. https://doi.org/10.5281/zenodo.1410543"@en <urn:uuid:b5e30fb1-dc19-4cfc-88d2-04e6ae0bc972> .
+<urn:uuid:0659a54f-b713-4f86-a917-5be166a14110> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/prov#Entity> <urn:uuid:b5e30fb1-dc19-4cfc-88d2-04e6ae0bc972> .
+<urn:uuid:0659a54f-b713-4f86-a917-5be166a14110> <http://purl.org/dc/terms/description> "A biodiversity dataset graph archive."@en <urn:uuid:b5e30fb1-dc19-4cfc-88d2-04e6ae0bc972> .
+<hash://md5/5ecb1985af14ecc1666a09c1b40b1763> <http://www.w3.org/ns/prov#usedBy> <urn:uuid:b5e30fb1-dc19-4cfc-88d2-04e6ae0bc972> <urn:uuid:b5e30fb1-dc19-4cfc-88d2-04e6ae0bc972> .
+<hash://md5/4b21dce4fe347da60acb574be7f7fa10> <http://www.w3.org/ns/prov#wasGeneratedBy> <urn:uuid:457ca683-eb6a-491d-b0d3-fe6085251f88> <urn:uuid:457ca683-eb6a-491d-b0d3-fe6085251f88> .
+<hash://md5/4b21dce4fe347da60acb574be7f7fa10> <http://www.w3.org/ns/prov#qualifiedGeneration> <urn:uuid:457ca683-eb6a-491d-b0d3-fe6085251f88> <urn:uuid:457ca683-eb6a-491d-b0d3-fe6085251f88> .
+<urn:uuid:457ca683-eb6a-491d-b0d3-fe6085251f88> <http://www.w3.org/ns/prov#generatedAtTime> "2026-07-31T12:39:25.692Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> <urn:uuid:457ca683-eb6a-491d-b0d3-fe6085251f88> .
+<urn:uuid:457ca683-eb6a-491d-b0d3-fe6085251f88> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/prov#Generation> <urn:uuid:457ca683-eb6a-491d-b0d3-fe6085251f88> .
+<urn:uuid:457ca683-eb6a-491d-b0d3-fe6085251f88> <http://www.w3.org/ns/prov#wasInformedBy> <urn:uuid:b5e30fb1-dc19-4cfc-88d2-04e6ae0bc972> <urn:uuid:457ca683-eb6a-491d-b0d3-fe6085251f88> .
+<urn:uuid:457ca683-eb6a-491d-b0d3-fe6085251f88> <http://www.w3.org/ns/prov#used> <https://media.springernature.com/original/springer-static/esm/art%3A10.1007%2Fs10531-026-03395-9/MediaObjects/10531_2026_3395_MOESM5_ESM.xlsx> <urn:uuid:457ca683-eb6a-491d-b0d3-fe6085251f88> .
+<https://media.springernature.com/original/springer-static/esm/art%3A10.1007%2Fs10531-026-03395-9/MediaObjects/10531_2026_3395_MOESM5_ESM.xlsx> <http://purl.org/pav/hasVersion> <hash://md5/4b21dce4fe347da60acb574be7f7fa10> <urn:uuid:457ca683-eb6a-491d-b0d3-fe6085251f88> .

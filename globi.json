@@ -1,0 +1,109 @@
+{
+  "@context" : [ "http://www.w3.org/ns/csvw", {
+    "@language" : "en"
+  } ],
+  "rdfs:comment" : [ "inspired by https://www.w3.org/TR/2015/REC-tabular-data-model-20151217/" ],
+  "tables" : [ {
+    "@context" : [ "http://www.w3.org/ns/csvw", {
+      "@language" : "en"
+    } ],
+    "rdfs:comment" : [ "inspired by https://www.w3.org/TR/2015/REC-tabular-data-model-20151217/" ],
+    "url" : "file:///home/jorrit/proj/globi/data-new/cyrille2026/10531_2026_3395_MOESM2_ESM_Plant-Insect-Interactions.tsv",
+    "dcterms:bibliographicCitation" : "Cyrille, N., Lelièvre, Y., Dumbardon-Martial, E. et al. Wild insect flower visitor assemblages and resource use in tropical gardens: driven by floral offer, modulated by honeybees. Biodivers Conserv 35, 213 (2026). https://doi.org/10.1007/s10531-026-03395-9",
+    "delimiter" : "\t",
+    "headerRowCount" : 1,
+    "decimalLatitude": "14.66667",
+    "decimalLongitude": "-61",
+    "localityId": "GEONAMES:3570311",
+    "localityName": "Martinique",
+    "interactionTypeName": "visitsFlowersOf",
+    "interactionTypeId": "http://purl.obolibrary.org/obo/RO_0002622",
+    "null" : [ "" ],
+    "tableSchema" : {
+      "columns" : [ {
+        "name" : "http://www.w3.org/ns/prov#wasDerivedFrom",
+        "titles" : "http://www.w3.org/ns/prov#wasDerivedFrom",
+        "datatype" : "string"
+      }, {
+        "name" : "http://purl.org/dc/elements/1.1/format",
+        "titles" : "http://purl.org/dc/elements/1.1/format",
+        "datatype" : "string"
+      }, {
+        "name" : "Period",
+        "titles" : "Period",
+        "datatype" : "string"
+      }, {
+        "name" : "http://rs.tdwg.org/dwc/terms/eventDate",
+        "titles" : "Date",
+        "datatype" : {
+          "base": "date",
+          "format": "MM/dd/YYY"
+        }
+      }, {
+        "name" : "Site",
+        "titles" : "Site",
+        "datatype" : "string"
+      }, {
+        "name" : "Transect",
+        "titles" : "Transect",
+        "datatype" : "string"
+      }, {
+        "name" : "Subsection",
+        "titles" : "Subsection",
+        "datatype" : "string"
+      }, {
+        "name" : "L_Subsection_m",
+        "titles" : "L_Subsection_m",
+        "datatype" : "string"
+      }, {
+        "name" : "H_start",
+        "titles" : "H_start",
+        "datatype" : "string"
+      }, {
+        "name" : "H_end",
+        "titles" : "H_end",
+        "datatype" : "string"
+      }, {
+        "name" : "Num_sp",
+        "titles" : "Num_sp",
+        "datatype" : "string"
+      }, {
+        "name" : "sourceTaxonGenusName",
+        "titles" : "Insect_genus",
+        "datatype" : "string"
+      }, {
+        "name" : "sourceTaxonSpecificEpithetName",
+        "titles" : "Insect_species",
+        "datatype" : "string"
+      }, {
+        "name" : "Insect_Best_ID",
+        "titles" : "Insect_Best_ID",
+        "datatype" : "string"
+      }, {
+        "name" : "sourceTaxonFamilyName",
+        "titles" : "Insect_family",
+        "datatype" : "string"
+      }, {
+        "name" : "sourceSexName",
+        "titles" : "Insect_sex",
+        "datatype" : "string"
+      }, {
+        "name" : "targetTaxonGenusName",
+        "titles" : "Plant_genus",
+        "datatype" : "string"
+      }, {
+        "name" : "targetTaxonSpecificEpithetName",
+        "titles" : "Plant_species",
+        "datatype" : "string"
+      }, {
+        "name" : "Plant_Best_ID",
+        "titles" : "Plant_Best_ID",
+        "datatype" : "string"
+      }, {
+        "name" : "targetTaxonFamilyName",
+        "titles" : "Plant_family",
+        "datatype" : "string"
+      } ]
+    }
+  } ]
+}
